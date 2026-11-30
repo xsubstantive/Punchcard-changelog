@@ -1,0 +1,14 @@
+---
+title: "Clearer results when a scanned PDF has no readable text"
+description: "Punchcard now tells you when a PDF has no readable text instead of marking it searchable, so audit AI and large-file processing don't quietly skip content."
+date: "2026-11-30"
+tags: [Bug Fix]
+version: "2026.11.30"
+---
+
+## Fixes
+
+- **Unreadable PDFs are now flagged.** If Punchcard reads a PDF and finds no searchable text, it reports that instead of marking the document searchable. Before, you could believe a document was ready for search and CoAudit when nothing in it could be found.
+- **Resumed PDFs are handled the same way.** Documents whose pages were processed in more than one pass are checked as a whole. A resumed PDF can no longer slip through as searchable when it has no readable text.
+- **The result stays the same on repeat checks.** A PDF flagged as having no readable text keeps that status. It won't flip back to searchable.
+
