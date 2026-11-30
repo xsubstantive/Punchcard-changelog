@@ -1,0 +1,51 @@
+---
+title: "Excel sampling and ledger import, binder sampling and forms, Financial Statement Review checklists and clearer CoAudit"
+description: "Punchcard adds Excel ledger imports with sampling and journal entry testing, sampling of spreadsheets and CSV files, firm sampling methodology, Financial Statement Review checklists, and clearer CoAudit chat."
+date: "2026-11-30"
+tags: [Feature, AI, Automation, UI, Bug Fix]
+version: "2026.11.30"
+---
+
+## Excel workpapers, ledger imports and journal entry testing
+
+- **Import a general ledger, journal register or trial balance in Excel.** Choose each source from the current workbook, a file on your device, or the engagement. Punchcard reconciles the import and, if you supply a trial balance, ties it out account by account and flags any unexplained difference.
+- **Sampling and journal entry testing from Excel worksheets.** Plan and issue auditable samples from editable workpapers, with each journal rule's score contribution shown. Issued samples can be verified later, even if you move or reorder the results.
+- **Ambiguous dates are no longer guessed.** Journal entry testing now follows clear day/month evidence in the column or asks you to state the date order, instead of silently reading dates month-first. Day-first dates with hyphens (such as 13-01-2025) are also read correctly.
+- **More accurate journal entry testing.** Zero-amount lines are flagged only when every amount is zero, and more account patterns are accepted for high-risk accounts.
+- **Better handling of real-world exports.** Duplicate column names, trailing report totals, balance-forward rows and comparative trial balances are handled, and a document number may repeat across different books.
+- **Cleaner worksheets.** Dropdown options no longer sit next to your data, and leftover hidden citation names are cleaned up when citations are removed.
+- **Sampling workbooks in CoAudit.** CoAudit can issue and verify sampling workbooks from accepted source evidence, and accepted file versions in the Binder can now run sampling automatically.
+
+## Binder: sampling, forms and library versions
+
+- **Sample any spreadsheet or CSV file** by monetary unit sampling or at random, from a Binder item or the Files tab. A general ledger item now has one **Sample…** menu with Random, MUS and JE testing.
+- **Firm sampling methodology.** Set your firm's risk table and optional risk questionnaire, with an AI draft of the answers. Sample sizes are calculated from them, and sampling produces a Word memo.
+- **Binder forms.** Create methodology surveys such as materiality as Binder items. Their answers can feed engagement values like performance materiality, and CoAudit can read, draft and fill them with your approval.
+- **Version history for library files.** Replacement versions of firm and personal library documents are kept, listed and downloadable. Work already relied on keeps the version it used.
+- **Roll-forward keeps more.** Engagements remember their template, roll-forward merges the template's latest setup, and library reference documents are copied with tasks and columns.
+- **Copy a Personal library document into an engagement**, with your approval, so it can be cited.
+
+## Financial Statement Review
+
+- **Checklists:** a review can hold several checklists. You can add, edit, remove and mark items not applicable, with Undo.
+- **Comment and Ask Punchcard.** Comment starts a thread for your team on a check or checklist item. Ask Punchcard puts a pill in the chat naming what you are asking about.
+- **Clearer checks.** Related checks are listed both ways, offsetting lines appear as one possible reclassification, and cards no longer repeat what their calculation already shows.
+- **More accurate comparisons.** Fewer false differences against last year's statements from unit misreads and per-share amounts. Report pages are told apart from notes more reliably.
+- **Review pages:** scanned statement pages are reviewed before coverage is reported missing, and German contents pagination is excluded from comparatives.
+- **Review screen:** the review opens full screen, a drag on blank page draws a box to check, and touch scrolling works again.
+- **Tooltips throughout the app** are consistent, open below their control and close when the pointer leaves.
+
+## CoAudit
+
+- **Paste screenshots** into the chat. Attached images are now seen as images.
+- **Plain-English activity rows and approval cards,** such as "Read cells" and "Delete rows", with clearer wording on destructive actions.
+- **Chat polish:** clearer error messages, "You chose:" recaps, and typing an email address no longer opens the @ picker.
+- **Excel add-in:** reading cells reports each cell's fill colour, parallel Python workers no longer block each other's reads and writes, and Excel's number precision no longer causes false write mismatches.
+- **Review marks:** a reviewed cell shows "✓ Validated ×" in its header, and a PDF fades beneath the Viewer header.
+
+## Fixes
+
+- **Clients' full request page** offers Upload once a request already has files.
+- Journal entry samples show flagged and related lines, and workpapers open at a readable zoom.
+- Saved MUS risk selections are restored when editing sampling plans.
+
