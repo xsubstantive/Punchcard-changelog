@@ -1,0 +1,30 @@
+---
+title: "Sealed Workpaper Records, Smarter Sampling Setup, and Fresher Binder Reviews"
+description: "Punchcard now signs Workpaper sampling records in Excel, simplifies sampling setup, and keeps Binder financial review current after trial balance changes."
+date: "2026-12-01"
+tags: [Feature, Automation, UI, AI]
+version: "2026.12.01"
+---
+
+## New
+
+- **Sealed, signed Workpaper records in Excel.** Sampling draws, ledger imports, journal entry tests, selected ranges and your conclusions can now be sealed as signed records. Punchcard issues the sampling seed, so a draw can be reproduced from the same seed.
+- **Verify seals and Seal now.** Two new buttons in the Excel task pane. Verify seals checks every sealed record and tells you if anything was edited, deleted or copied from another engagement. It also notes when the live workbook has changed since sealing. Seal now seals the selected range, any pending records and new conclusions.
+- **Preparer and reviewer sign-off.** A preparer or reviewer can countersign a sealed record. You can't review your own record, so a different person has to sign as reviewer.
+- **Signed records in Excel Settings.** Settings now separates whether a record's signature is still valid from changes made to the live workbook.
+- **/JE Testing source choices and workbook drops.** You can choose where journal entry data comes from, or drop it in from a workbook.
+
+## Improvements
+
+- **Choose a sampling method after selecting rows.** For monetary unit sampling, risk is assessed first, before misstatement. Method cards stack when the sidebar has room.
+- **Simpler sampling setup.** Binder sampling setup now lives in Suggestions. You can accept proposals straight from history, with Accept placed after Reject and Open.
+- **Binder setup cascades.** Setup now flows from firm to client to engagement.
+- **File columns are checked before sampling triggers run.** Punchcard inspects the columns in accepted files before it runs sampling triggers.
+- **Financial Statement Review checklists.** Comparisons now require both sources. Browse is unified, and Punchcard reads the checklist PDFs your instructions name.
+- **Readable migrated checklists.** Migrated Financial Statement Review skills now show as numbered checklists. Old formatting leftovers in their descriptions are cleaned up.
+
+## Fixes
+
+- **Binder financial review stays current.** It now refreshes after trial balance changes. Generated reports are checked for freshness before use.
+- **Clearer messages.** Refused signatures and seals now explain why in plain sentences.
+
