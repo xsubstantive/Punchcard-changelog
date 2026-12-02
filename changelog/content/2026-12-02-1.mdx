@@ -1,0 +1,61 @@
+---
+title: "Trial Balance Upgrades: Balance Columns, Import Undo and Pasted Rows, Plus a New Workpaper Status"
+description: "Punchcard adds custom balance columns, undo for trial balance imports, pasted-row and cross-trial-balance imports, and a clearer Workpaper sign-off status so auditors can work faster and with fewer surprises."
+date: "2026-12-02"
+tags: [Feature, UI, Bug Fix]
+version: "2026-12-02"
+---
+
+## Trial balance
+
+### New
+- **Balance columns**: Add a column from the Columns menu that combines a base balance (Unadjusted, Adjusted or Final) with the approved entries of the entry types you choose. Subtotals, totals, Account Groupings and exports follow it.
+- **Columns menu**: Show, hide, reorder and rename balance columns, and add variance columns that compare two columns as an amount or a percentage. The setup is saved for everyone on the engagement and exports follow it.
+- **Undo import**: Take back the latest import, including a first import, from the toast after importing or from the Import menu. If later work depends on the import, Undo explains why it can't be undone.
+- **Paste rows**: Paste rows copied from a spreadsheet straight into the import dialog.
+- **Import from another trial balance**: Bring balances from another trial balance, in this engagement or another one for the same client. Choose its Unadjusted, Adjusted or Final balances, for this year or the prior-year column.
+- **Check source for changes**: See when an imported file has a newer version. Review the differences, then re-import from the source with your earlier choices kept.
+- **Replace or Add imports**: When importing again, choose Replace balances or Add new accounts. You can choose to round balances to the nearest 1, 10, 100 or 1,000 and retype or leave out account numbers that have problems.
+- **Tick marks**: Mark figures with tick marks from the row menu or the account inspector, add a note, and see them in the legend and in exports.
+- **Selection totals**: Ticked accounts show what they add up to in each shown balance column. Copy the total to paste into a spreadsheet.
+- **Group class**: Set a group's class from New group, Rename or the group header menu. Groups that exist only for the tax return can be marked **Tax return only**, so their accounts aren't flagged "No class".
+- **Next year on journal entries**: Choose whether an entry is carried next year, repeated, repeated without amounts or reversed. Entries carried by a roll forward say which entry they came from and list accounts still to be mapped.
+- **Amount formats**: Imports accept amounts such as "500-", "$1,234.56", "($500)" and a dash for zero.
+- **Net income note**: Net income says when unmapped accounts are left out and offers Show to list them.
+
+### Improved
+- **Import dialog**: Shows the first rows as read, folds away file settings until needed, and explains an imbalance more clearly.
+- **Deleting**: Deleting a trial balance now lists the Workpapers and sign-offs that depend on it. Deleted trial balances can be restored.
+- **Undo**: Anyone who may change a trial balance can undo or restore a change, and Undo import stays available after later changes that don't touch it. Undo toasts stay up for 10 seconds.
+- **Journal entry form**: Waits to show validation until you've started the entry, and formats amounts when you leave a field.
+- **Exception tick marks** are labelled "Exception", not shown in red alone.
+
+### Fixed
+- Selecting a group's class no longer closes the New group or Rename fields.
+- Pasted rows with unclosed quotes are now refused, with the row named.
+- Import can no longer go ahead on text edited after the preview.
+- Replace balances no longer proposes the wrong entity balances when a newer workbook adds a column.
+- Fixes to source rows now follow the latest preview.
+- Signatures now go stale when a balance column's entry types change.
+- Delete stays off until the dependency check succeeds.
+- The tick mark library follows the firm you've switched to.
+- Pasted selection totals keep their line breaks when copied by hand.
+- Queued column saves no longer overwrite another auditor's change after a conflict.
+
+## Binder
+
+### New
+- **Status shows whose turn it is**: Each Workpaper shows one status, such as Waiting, Review, Returned or Complete, with "Changed after complete" when later changes make signatures stale. Change it from the status menu, which signs for you or returns the Workpaper for changes.
+- **Sign-offs as one-line rows**: Sign from the circle at the left of each row. Set due dates, assign people, and move or remove reviewers. Select several rows at once to act on them together.
+- **Returns keep other sign-offs**: A return clears only that position's sign-off, takes an optional note, and has Undo.
+- **Portfolio exports**: Trial balances download as Excel workbooks and forms as Word documents, and they follow the folder's saved Workpaper order.
+- **Trash moves to the ⋯ menu**, with a count of what it holds.
+
+### Fixed
+- Duplicated Workpapers can now be signed off.
+- Workpapers can no longer get duplicate W/P references.
+- Workpapers Punchcard is preparing can be deleted.
+- A stale generated report is no longer shown as Complete.
+- The folder chip no longer pushes the close button off narrow windows.
+- Oversized portfolios are now caught before download.
+- Activity no longer lists a bare "status" line for each new Workpaper.
