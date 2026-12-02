@@ -1,0 +1,43 @@
+---
+title: "Connect your own AI agent, binder portfolios, workpaper trash and duplicate, and a stronger Excel JE testing flow"
+description: "Punchcard now lets your own AI agent work with your engagements, adds binder portfolio downloads, Trash and Duplicate for workpapers, and smoother Excel journal entry testing and trial balance imports."
+date: "2026-12-02"
+tags: [Feature, Bug Fix, AI, Automation, UI]
+version: "2026.12.02"
+---
+
+## New
+
+- **Connect your own AI agent to Punchcard.** After you approve access, your agent can look up engagement data, list, search and read engagement files, and ask CoAudit questions. It acts as you, with your access. CoAudit conversations started this way are saved in Punchcard. Firms control this with a single on/off switch, which is off by default.
+- **Download a binder portfolio.** From the binder's ⋯ menu, choose **Download portfolio…**, pick the index columns and prepare it. You get a ZIP of the workpaper files with a readable index for people outside Punchcard. You're notified when it's ready, and Activity records the download.
+- **Duplicate workpapers and reorder them within a folder.** Use **Duplicate**, **Move up** and **Move down** in the row menu, or drag a workpaper to a new spot. Undo is available right after a duplicate.
+- **Trash for workpapers.** Deleting a workpaper now works from the binder with an **Undo**. The new Trash view shows what was deleted and by whom. You can restore items there or delete them permanently. Punchcard tells you when a workpaper can't be deleted, for example because it's locked or someone else has it checked out.
+- **Add or remove reviewers on a workpaper.** A firm can require up to three reviewers, and each engagement can change that. Review and approval settings now sit in one place, including whether an entry's preparer may approve it.
+- **Binder sign-offs in My work.** Sign-offs waiting on you appear next to your tasks, labeled with the workpaper's reference and name. The engagement list shows them the same way.
+- **Keep an entry's original number in the trial balance.** Entries brought from another system can keep the number they had there.
+- **Manage a client's saved mappings.** **Mappings > Saved for this client…** lets you rename, archive and restore saved mappings. The firm's Activity page now tracks changes to the trial balance library.
+
+## Improvements
+
+- **Workpaper comments are simpler.** Each workpaper conversation is one comment thread. To ask someone to act, @mention them. One toggle, **Carry to next period**, marks a thread to carry forward, and a quiet **Next period** badge shows it.
+- **One comment box everywhere.** It reads "Leave a comment…", with a round send arrow. The "Internal" and "Visible to client" labels are gone, because where a comment sits already tells you who can read it.
+- **Signing history is now in a workpaper's Activity.** Use the new **Sign-offs** filter to see signatures alone, with their version and what later cleared them.
+- **A workpaper's description shows under its title.** Editors can add one right there.
+- **Anyone with the right can undo or restore a trial balance change.** The change is recorded under their name, and Activity says whose change was taken back. A deleted trial balance now offers **Restore** to anyone who may change it.
+- **Excel JE testing starts from the posting ledger.** General ledger imports default to JE testing. You review the proposed columns and rules before running. Large ledger imports are faster, and original exports, including QuickBooks, reconcile more reliably. Reconciliation results show checks with exceptions first, with clearer differences.
+- **Excel cell details show typed reasoning.** Punchcard's findings are now distinguished from reviewer sign-off.
+- **The Excel and Word agent can see Request and task statuses,** which makes reconciling a lead sheet against Punchcard easier.
+- **Financial Statement Review can run numbers only.** Ask for "tick and tie only" and the review leaves out wording findings.
+- **Faster Request list imports.** Imported files from past engagements are no longer read on arrival and are processed only when something needs them.
+- **Unresolved workpaper comments now block finalizing a binder.** Notes for next period never do.
+
+## Fixes
+
+- **Trial balance imports:** Workbooks exported from accounting systems with formatting that runs to the last Excel column now import. Consolidated exports with entity columns headed by name are now recognized.
+- **Excel JE testing:** A second run in the same session no longer wrongly reports that the worksheet setup changed.
+- **Tick marks:** Tick mark changes now respect file access, finalized binders and locked workpapers.
+- **Removing someone from an engagement:** This now follows the binder's sign-off rules. It clears only their unsigned sign-off slots and leaves finalized binders untouched.
+- **Restored workpapers:** They get a free W/P reference when theirs was taken, and a restored form again feeds its values to the workpapers that use them.
+- **Trial balance:** A restored trial balance shows **Restore** again if someone deletes it again.
+- **Binder threads:** Older threads are found when a workpaper has many, and the review scheme dialog no longer shows "[object Object]".
+
