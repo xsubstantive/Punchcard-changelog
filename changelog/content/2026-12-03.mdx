@@ -1,0 +1,51 @@
+---
+title: "Trial Balance Named Column Views, Portfolio Exports and Faster PDF Opening"
+description: "Punchcard adds named column views to the trial balance, exports trial balances and forms as files in binder portfolios, and makes PDFs open more reliably."
+date: "2026-12-03"
+tags: [Feature, Bug Fix, Performance, UI]
+version: "2026-12-03"
+---
+
+## New features
+
+- **Named column views on the trial balance:** The Columns menu now starts with a **View** choice. Switch between Default and your own named views, and each person's choice is remembered per trial balance. Editors can add a view as a copy of the one shown, rename it, or delete it (with Undo). Reset and Remove apply to the view you made them in, and the export follows the view you're looking at and names it.
+- **More standard tick marks:** The standard library now includes **Agrees to GL**, **Agrees to supporting document**, **Immaterial** and **Unreconciled difference**.
+- **Tick marks on generated lead sheets:** A generated lead sheet shows its accounts' tick marks in a new Tick marks column and a separate Tick marks sheet, as they stood when it was generated.
+- **Trial balances and forms in binder portfolios:** A portfolio now includes each trial balance as the same workbook its Export button produces, and each form as a Word document showing sections, answers, who gave them and when, notes and sources. An export that fails falls back to a link to the app.
+- **Trash moved to the binder's ⋯ menu:** Trash now lives in the ⋯ menu, which shows how many items it holds. Deleting a workpaper offers **View Trash**, and finalizing counts workpapers in Trash under "Left out".
+- **Roll forward improvements:** Before a first import, the trial balance tells you what last year's roll forward will add. A new quick filter, "N entries carried from last year to review", counts down as you approve entries. Roll forward also carries your column setup, and tells you when a column is dropped because the entry type no longer exists.
+- **Variance columns can ignore the sign.**
+
+## Improvements
+
+- **PDFs open faster and more reliably:** Documents in the Excel and Word add-in panes now open more quickly, and a PDF that fails to load shows an error right away instead of waiting out a long delay.
+- **Clearer messages when an Excel edit is cancelled:** If a write held behind your cell edit times out or is stopped, you're told the outcome is unknown, to press Enter or Esc, and to check what landed before re-sending. Read-only users see a plain reason (no access, removed, signed out) instead of a raw server reply.
+- **New groups start in the right place:** A new group from the toolbar starts on Choose class. From a group's menu, it keeps that group's class.
+- **Balance columns recover after Undo:** Undoing an entry type delete restores its columns. A note before Columns says what's unavailable.
+- **Narrow task pane:** Long journal entry testing dropdowns in Excel stay usable and scroll within the pane.
+- **Binder composer:** A long folder name no longer pushes the close button out of view on a narrow window.
+
+## Fixes
+
+- **Binder:**
+  - A portfolio of only trial balances and forms now respects the size limit.
+  - A duplicated workpaper can be signed off without first checking in another version.
+  - You can delete a workpaper that Punchcard is preparing.
+  - A comment added while a binder is being finalized is now handled correctly.
+  - Binder settings are honored in engagement navigation.
+- **Trial balance, signatures and imports:**
+  - Signatures now go stale when an approved entry moves to another type that a balance column reads.
+  - Saved column changes no longer overwrite another auditor's edits after a conflict.
+  - Tax return only subgroups are left out of the pivot's Expenses.
+  - The tick mark library no longer shows another firm's marks after you switch firms.
+  - A named view can't take the reserved name "default".
+- **Imports:**
+  - Pasted rows with unclosed quotes are refused, with the row named.
+  - Import stays disabled until your latest pasted text has been checked.
+  - Re-importing from a source keeps a saved entity sum, saved account numbers on rows with blank account cells, and the name of a new rounding account.
+  - Fixes apply to the latest preview.
+  - Retrying a committed import after its source changed now works.
+  - Undo is refused when it would remove carried prior-year balances, or when it affects consolidated trial balances above.
+- **Deleting accounts, groups and mappings:** Delete stays off until the binder impact has loaded, and a failed lookup says so with Try again.
+- **Copying:** Copying a multi-line selection total when the clipboard is blocked keeps its line breaks.
+
