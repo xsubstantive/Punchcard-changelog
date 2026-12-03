@@ -1,0 +1,55 @@
+---
+title: "Binder permissions, Bank of Canada rates in Excel, and a faster CoAudit"
+description: "Punchcard adds finer binder permissions, a documentation completion date, Bank of Canada exchange rates in the Excel add-in, trial balance report options, and a CoAudit fix for large batches of approvals."
+date: "2026-12-03"
+tags: [Feature, Bug Fix, Performance, Automation, UI]
+version: "2026.12.03"
+---
+
+## New
+
+- **Bank of Canada exchange rates in Excel.** The new `PC.BOC_FX_RATE` function returns the Bank of Canada's daily rates. You can also ask for the monthly or annual average for the period containing a date. Other currency pairs are converted through the Canadian dollar. A rate for a recent date is checked again once it is final, so a cell no longer keeps an early figure.
+- **Finer binder permissions.** Firm roles can now grant binder actions one at a time:
+  - create and organize workpapers
+  - sign as preparer or reviewer
+  - lock and unlock
+  - finalize and reopen
+  - delete permanently
+  - change after assembly
+  - take over a checkout
+  - remove a departed signer's sign-off
+- **Clear guidance when you can't do something.** Menus leave out actions your role can't perform. Buttons you can't use show who on the engagement can.
+- **Documentation completion date in the binder.** The binder header shows "Assembly ends Dec 14" or "Past assembly". After that date, changes to the binder or trial balance need the "Change after assembly" permission and a reason. The reason is recorded in the binder's Activity as "After assembly". Analytics lists engagements that are past assembly or within 15 days of it.
+- **Binder at a glance.** With no workpaper selected, the inspector shows how many workpapers are at each status, your unanswered comments, and when assembly ends. Click a status or "Comments to me" to see just those workpapers. Filter also gains a Status option.
+- **Trash improvements.** You can tick several workpapers and restore them together with "Restore N". The new "Empty Trash…" permanently deletes everything in Trash that you can open. It asks you to confirm first, and Activity records it.
+- **Export comments to a spreadsheet.** The Comments view can export every thread that matches your filters. Each row has the W/P reference, workpaper, full opening comment, author, dates, replies, resolution and recipients.
+- **Trial balance report options.**
+  - Choose groups, detail level and columns for a trial balance report.
+  - Lead sheets offer detail and column choices, and Regenerate shows the options a sheet was made with.
+  - Workbooks list their options in the header.
+- **Plainer sign-off grouping.** Group by Sign-off progress now uses the same words as the status pill: Waiting, Preparer, Reviewer 1–3, Review, Returned and Complete. "Duplicate" is now "Make a copy…".
+
+## Improvements
+
+- **Post-run summaries match the right run.** The summary after an automation run now describes that run's own work. When runs start back to back, each one gets its own summary.
+- **Lead sheets stay up to date.** The "Other accounts" line now refreshes with the data. Formulas also work past column Z.
+- **Reports remember their settings.** A report notices when columns or headings have changed and treats the change as out of date. Groups that were deleted since the report was made are left out, and the sheet says so.
+- **Trial balance changes after assembly.** You are asked for your reason once, and the change then goes through.
+
+## Fixes
+
+- **CoAudit no longer freezes on large approval batches.** Many large data writes waiting for approval at once could lock up the pane and cancel all of them with nothing written. Large batches now stay responsive.
+- **Decimal-comma workbooks.** Approval summaries now respect your workbook's decimal separator, so "10,20" is read correctly.
+- **Dropping files on an empty Request works again.** Dropping files onto the Files section of a Request with no files now uploads them.
+- **Binder permissions now work consistently.** Several roles that could not reach actions they were allowed to do can now do them:
+  - Organize-only roles can rename, move and reorder workpapers.
+  - Signing-only roles can re-confirm and take back their own sign-offs.
+  - Roles that can take over a checkout can do so without management rights.
+  - Anyone can discard their own checkout.
+- **After-assembly reasons are asked for reliably.**
+  - A multi-delete past assembly now asks for one reason that covers every workpaper.
+  - Engagement settings in Clients now ask for a reason too.
+  - Reasons stay on the workpaper they belong to.
+- **Empty Trash and Trash restores are safer.** Empty Trash stops and tells you how many were deleted if something blocks it partway. Only one Trash action can run at a time.
+- **Dates use the right day.** The Comments export dates each comment by your time zone. The firm's assembly date uses the firm's time zone.
+
