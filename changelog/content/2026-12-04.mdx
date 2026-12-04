@@ -1,0 +1,22 @@
+---
+title: "CoAudit Handles Larger Excel Imports and Can Remove Review Checks on Request"
+description: "Punchcard's latest release lets CoAudit remove Financial Statement Review checks you ask it to drop, keeps large Excel imports from stalling, and speeds up typing in Requests."
+date: "2026-12-04"
+tags: [Feature, Bug Fix, Performance, AI]
+version: "2026.12.04"
+---
+
+## Features
+
+- **CoAudit can remove checks you ask it to remove.** If you asked for a numbers-only Financial Statement Review and ended up with wording, policy, and disclosure checks too, just tell CoAudit in the chat. It moves those checks to the review's removed list, where you can put them back at any time. Checks you have already validated or flagged are always kept, and CoAudit only removes what you name, asking first if your request is vague.
+- **Drop last year's statements from a review.** You can now ask CoAudit to run a review without prior-year statements. Last year's file is no longer read, and no longer holds up the review, when the prior-year comparison isn't being run.
+
+## Improvements
+
+- **Fewer approval prompts in Manual mode.** Values CoAudit has just copied or moved in Excel are treated as its own work, so you are no longer asked to approve overwriting them within the same turn (up to 20,000 cells).
+
+## Fixes
+
+- **Large Excel imports no longer freeze.** Big imports with many cited cells could lock up the CoAudit pane for minutes and stop half-finished. A large write that previously took about 14 seconds now takes under one.
+- **Typing in a Request description is fast again.** On engagements with many Requests, each keystroke used to slow down the whole board. Typing now stays responsive.
+
