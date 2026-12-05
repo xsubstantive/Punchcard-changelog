@@ -1,0 +1,51 @@
+---
+title: "Excel JE Testing and Sampling on Flat Tables, Stratification, Dark Mode and Quieter Notifications"
+description: "Punchcard adds a flat-table skill and a stratification skill to CoAudit in Excel, makes JE testing and sampling available to everyone, and gives auditors clearer notifications and a Home screen that shows new activity."
+date: "2026-12-05"
+tags: [Feature, AI, Automation, UI]
+version: "2026.12.05"
+---
+
+## CoAudit in Excel
+
+- **Flat-table skill:** `/flat-table` turns a messy worksheet into a clean table on a new sheet. This covers a reformatted ledger, or a report with headings and subtotals mixed in among its lines. Your original sheet is never edited. A check sheet shows the rows accounted for, any rows left out and why, and whether the amounts and printed subtotals agree with the source.
+- **JE testing and sampling run on a flat table:** If a worksheet can't be read as one, Punchcard sends you to the flat-table skill and then continues on the flat copy. Recognized reports, such as a QuickBooks general ledger or journal, are converted and checked first.
+- **JE testing and sampling are on for every Excel user:** The **JE Testing** pill fills in the request for you to review and send.
+- **QuickBooks Online ledgers:** The newer export layout is now read correctly, including its running balances and account totals. Lines with no journal number are grouped into proposed entries that net to zero. Punchcard says when it has done this so you can look the grouping over.
+- **Stratification skill:** Stratify a worksheet on its own and save a workpaper with independently sortable tables.
+- **Advanced procedure editing:** Build more detailed conditions for sampling and JE testing, with a direct AND/OR join between conditions and an easy way back to Basic mode.
+- **Faster, safer writes:** The Excel pane no longer slows down workbooks that hold no JE or sampling run.
+
+## Reasoning cards and citations
+
+- **One reasoning card:** Each finding shows a title with the result, a 10-key style tape of the figures, and a short explanation. The tape recalculates amounts, dates and terms, and ends in a **Difference** line. A difference of zero shows in green.
+- **Clearer comparisons:** Amounts, dates and wording are compared separately, and different currencies are never mixed. Dates are read by each document's own order. If a date could be read two ways, Punchcard says so instead of guessing.
+- **Citations are linked words:** In chat, the cited words themselves are the link, with the source's file icon. Other citations on a cell sit in a gray box under the reasoning.
+- **Flag asks what's wrong:** After you flag a cell, a short note can explain why. It is added to the cell's reasoning.
+
+## Viewer and Context
+
+- **Drop files onto the Viewer:** Drop to open. The files upload and the first one opens.
+- **Recognize text / Use PDF text:** Re-read a PDF with text recognition, or go back to the PDF's own text.
+- **Zoom menu:** Fit width, Fit page and Actual size now sit in one menu. Your zoom is kept between documents, and citation jumps no longer change it.
+- **Use detected table:** Draw a box over a detected table and take the table as is.
+- **New engagement from the pane:** Create an engagement from the header, search for or create a client in one field, and search engagements with the same default order as Home.
+- **Dark mode:** The pane follows Excel's light or dark theme, with refreshed colors, buttons and empty states.
+
+## Notifications, Home and Requests
+
+- **Inbox, bell and summary email go by request:** Each row says what happened on a request in one line, such as "Pat uploaded 5 files and submitted it". Comments keep their own rows. The summary email never lists file names.
+- **Punchcard activity is labeled:** Work done by Punchcard shows as "Punchcard (for Pat)" and is kept separate from a person's own changes.
+- **Request imports are quiet by default:** Importing requests from Excel notifies no one unless you tick **Notify people**. Each import appears as one line in Activity.
+- **Clients and hidden or archived engagements:** Clients get no notifications from Hidden or Archived engagements. The team still hears everything, including when a client downloads a file from an Archived engagement.
+- **Home shows a blue dot for new activity** since you last opened an engagement. Engagements you have never opened show no count, and opening one clears its dot immediately.
+- **Client Home** now says what each engagement still needs from the client, such as "3 requests to do · next due Dec 1". The client's request list is also simpler.
+
+## Fixes
+
+- Failed steps in CoAudit now stay visible in the transcript with the reason, instead of disappearing.
+- CoAudit approval cards show exactly what will change in each cell, in one place, and email drafts say **Send…**.
+- A client's name or email still turns up when you search for people to mention.
+- Home's activity dot no longer comes back after you open an engagement.
+- Binder take-overs are credited to the person, not Punchcard.
+
