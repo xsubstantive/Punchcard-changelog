@@ -1,0 +1,29 @@
+---
+title: "Quantum-resistant Workpaper seals, AI agent setup in Settings, and smoother Request lists"
+description: "Punchcard now protects Workpaper seals and app connections against future quantum attacks. It also adds AI agent setup in Settings and makes Request lists more reliable."
+date: "2026-12-05"
+tags: [Feature, Bug Fix, Performance, UI, AI]
+version: "2026.12.05"
+---
+
+## Features
+
+- **Quantum-resistant Workpaper seals:** Every seal, countersignature and ledger-exception decision is now signed with two independent signatures. A seal verifies only when both check out, so it stays trustworthy for the full audit retention period. The Excel add-in verifies both signatures.
+- **Stronger protection for your connection:** Traffic between your browser and Punchcard now uses quantum-resistant encryption. Traffic recorded today can't be decrypted later.
+- **AI agents in personal Settings:** A new **AI agents** page shows whether each firm you work with has AI agents turned on. When one does, the page gives you the address to connect, with Copy buttons and steps for Claude and Cursor. If your firm has them off, firm admins get a **Turn on** link and everyone else gets **Ask firm admins**. That button opens a ready-to-send email to your admins.
+- **What's new in the Guide:** Both guides now have a **What's new** page that lists recent changes to the pages you can open. The auditor guide also includes client-guide changes.
+
+## Improvements
+
+- **Retention counts from the date archived:** Engagements you archive in the app now get an archive date, and retention counts from it. Engagements archived earlier without a date start counting from the day of this release.
+- **Consistent Agent name:** The assistant is now called **Agent** in answers, drafts and sampling setup. **Ask Punchcard** is unchanged.
+- **Faster Workpaper and task screens:** Opening tasks and viewing which Workpapers are linked to a Request now loads noticeably faster, especially on engagements with many files.
+
+## Fixes
+
+- **Request lists:** Interactions in the Request list work again. Edits and deletes now stay in sync across engagement views, and newer edits aren't overwritten.
+- **Uploads on Requests:** **Retry all** stays available while any upload has failed. Each file refreshes as its own retry succeeds, and re-picking a file keeps other failures with the same name.
+- **File previews and discussions:** Closing a preview of a kept file works correctly. Discussion folder names refresh. The client picker keeps its highlight in step with your selection and shows full labels.
+- **Engagement settings:** Partial updates to an engagement no longer risk blanking its description during a release.
+- **Agent chat:** Long chats keep the edited email drafts and account balances the Agent may need later. Tool calls with no arguments no longer fail.
+
