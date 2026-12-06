@@ -1,0 +1,22 @@
+---
+title: "Journal Entry Testing: Filter-Aware Coverage, Previews Before Run, and Longer Test Runs"
+description: "Punchcard now shows how much of your journal entry population each test covers, previews selected amounts before you run, and gives large Excel journal entry tests more time to finish."
+date: "2026-12-06"
+tags: [Feature, UI, Performance]
+version: "2026-12-06"
+---
+
+## Journal entry testing
+
+- **Coverage that follows your filters**: When you filter journal entries, Punchcard now shows how much of the filtered ledger your defined posting measures cover.
+- **Compare against the full population**: See how the entries matched by a journal entry procedure compare with the full population, so you can judge how representative your selection is.
+- **Preview before you run**: Selected amounts and coverage appear before you click Run, so you can confirm the selection looks right without waiting for results.
+- **Clearer monetary coverage on threshold rules**: Punchcard now makes it clearer which threshold rules show monetary coverage.
+- **Results organized around the ledger**: Journal entry test results are now arranged around the ledger, making it easier to see how each result relates to your population.
+- **Clearer card actions**: The actions on journal testing cards are labeled more clearly.
+
+## Reliability
+
+- **More time for large Excel runs**: Journal entry tests on large Excel files now have up to fifteen minutes to finish, so big ledgers are less likely to stop before completing.
+- **Safer result updates**: Existing journal entry results are only replaced after the check of external formulas in your workbook finishes, so a run that doesn't complete won't overwrite earlier results.
+
