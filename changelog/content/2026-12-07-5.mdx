@@ -1,0 +1,22 @@
+---
+title: "Cleaner Excel add-in layout, plus reasoning you can check in the sheet"
+description: "Punchcard's Excel add-in now has a cleaner pane, reasoning written into the sheet that carries its own citations, and fixes to links and citation jumps that make audit AI results easier to verify."
+date: "2026-12-07"
+tags: [UI, AI, Bug Fix]
+version: "2026.12.07"
+---
+
+## Improvements
+
+- **Reasoning written into the sheet now carries its own citations.** When you ask CoAudit for reasoning in a Reasoning or Notes column, or for a conclusion, that cell holds the plain-language reasoning. Its supporting detail has inline citations, so you can check the result from that cell. The result next to it no longer gets a second copy of the same reasoning.
+- **One consistent background across the Excel add-in pane.** The Agent, Context, Viewer and Settings tabs now share a single background that matches Office's own header. The inset panel card around the chat and Context list is gone, which gives your content more width.
+- **The details and reasoning sheet is easier to tell apart from the content behind it.** It has a darker background in light mode, so the white cards on it stand out. In dark mode it sits on a brighter layer.
+- **The conversation scrolls behind the message box.** Chat messages now run on underneath the composer and fade out gently above it. Empty, loading and error states in the Viewer, and Word documents, also run on underneath the details sheet.
+
+## Fixes
+
+- **Long workbook links in reasoning wrap naturally.** A long link now wraps with the rest of the sentence, flush left, and the comma that follows stays beside it. Before, the link took a whole centred line.
+- **Word citations centre in the visible part of the document.** When you jump to a citation in a Word document, it now lands in the area above the details sheet, as PDF citations already did.
+- **"Jump to latest" no longer sits in the fade above the message box.** The button now sits just above the fade, so it isn't partly washed out.
+- **The chat scrollbar stays visible and usable.** The message box no longer covers it.
+
