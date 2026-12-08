@@ -1,0 +1,22 @@
+---
+title: "Financial Statement Review: Fewer False Alarms, Better Multi-Page Tables, and Reliable CoAudit Triggers on Binder Items"
+description: "Punchcard's Financial Statement Review now catches false alarms while it reviews, reads tables that span pages, and CoAudit triggers on binder items now run with clearer errors."
+date: "2026-12-08"
+tags: [Feature, Bug Fix, AI, Automation]
+version: "2026-12-08"
+---
+
+## Improvements
+
+- **False alarms are cleared during the review.** Financial Statement Review now takes a second look at flagged numbers while it reviews the pages, not only after it finishes. Prior-year false alarms, such as a contents-page number read as an amount, are less likely to reach the review page. If a review stops early, the numbers it had already recorded still get that second look.
+- **Tables printed across pages are read as one table.** On large reports, a table that continues on the facing page is now linked to the page before it. This covers fund statements, combining schedules, and ten-year tables with heading rows. Totals such as Total Governmental Funds and Total Nonmajor Funds are now cross-footed across all the pages of the table.
+- **Page numbers and table numbers are no longer treated as amounts.** Contents-page entries, and numbers after "Table", "Exhibit" or "Schedule", are not compared with last year's figures. This removes false prior-year differences such as "131 vs 132".
+- **Statistical sections are read as their own section.** They are no longer read as part of the budget schedule before them.
+- **A continued review is faster and more consistent.** Checks that were already judged are not judged again. Tables that were already set aside are not compared with last year again.
+
+## Fixes
+
+- **Statement pages under a "Table of Contents" link are read as statements.** Filings that print amounts in thousands are no longer mistaken for contents pages, so their amounts are included in the prior-year comparison.
+- **CoAudit triggers on binder items now run.** A trigger set up on a binder item used to fail with an unhelpful "not this run" message. Saving a trigger now tells you if it asks for request details that a binder item can't provide, and points you to the binder file input instead.
+- **Failed runs say what went wrong.** The run page names the input it couldn't read and what to change. Triggers saved the old way are repaired when you update them, and when a binder is rolled forward.
+
