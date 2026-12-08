@@ -1,0 +1,27 @@
+---
+title: "Document reviews start in chat, clearer stopped replies, and Excel citation fixes"
+description: "Punchcard now lets you start Financial Statement Review from chat with all documents on one card, explains stopped CoAudit replies, and keeps Excel citation details accurate."
+date: "2026-12-08"
+tags: [Feature, AI, Bug Fix, UI]
+version: "2026.12.08"
+---
+
+## Improvements
+
+- **Start document reviews in chat:** Begin a Financial Statement Review from the chat. The review is created when you add your files, and the results panel appears as soon as the first result arrives.
+- **One card for all review documents:** Add your main document and any supporting files together on a single card. Multiple supporting files are now accepted.
+- **Clearer upload prompts:** The first document card is focused automatically, and the required upload action is clearer.
+- **Drafts survive chat switches:** A review you are setting up is kept if you switch to another chat and come back. A lost connection no longer creates a duplicate review.
+- **Scanned statements can be verified from the file menu:** The scope dialog now supports verifying scanned statements.
+- **Comments on demand, titles stay visible:** Comments remain available when you want them, and the review title is kept in compact layouts.
+- **Excel reasoning cards show the original wording:** Hovering over a citation now shows the original dates and wording from your spreadsheet.
+
+## Fixes
+
+- **CoAudit no longer shows an empty reply:** If a reply is stopped before it answers, CoAudit now says "Stopped before answering" (or "Interrupted before answering" for earlier replies) instead of showing a blank bubble. When the reply had finished reading and made no changes, you can choose **Send again**.
+- **Excel cell details stay in place:** Following a citation to another file no longer loses the cell details you were viewing.
+- **Initial file uploads go to the right place:** Files you add at the start of a Financial Statement Review now go to the assistant chat card.
+- **Dark mode is easier to read:** Contrast is restored in Agent actions, menus, and labels.
+- **Binder item details are simpler:** Suggested actions have been removed from binder item details.
+- **Same PDF in separate reviews:** You can now use the same PDF in separate Financial Statement Review Beta tasks.
+
