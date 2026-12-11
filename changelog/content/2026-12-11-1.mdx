@@ -1,0 +1,15 @@
+---
+title: "Automations keep one running draft instead of one per run"
+description: "Punchcard automations can now keep updating a single draft of a Workpaper, so auditors review one current draft instead of a pile of near-duplicates."
+date: "2026-12-11"
+tags: [Automation, Feature]
+version: "2026-12-11"
+---
+
+## Improvements
+
+- **One running draft per automation:** An automation that proposes a new version of a binder file can now build on its own last draft. Each run starts from that draft, not the accepted file, and replaces it with the revised version. You get a single up-to-date draft to review, not a new one for every run.
+- **Option to start from the accepted version:** If you want a run to work from the accepted file, a binder file input can still ask for it.
+- **Easier to see where a draft came from:** Drafts and accepted versions now show which automation produced them. This carries over when a draft is accepted.
+- **Editor fix:** Turning the new option on or off in the automation editor now enables **Save** without any other change.
+
