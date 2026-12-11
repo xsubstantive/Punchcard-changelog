@@ -1,0 +1,20 @@
+---
+title: "CoAudit Replies in the Language You Type, Plus Status Report Excel Imports"
+description: "Punchcard's CoAudit now answers in the language you actually write in, and Requests exported from a status report's Excel download can be imported back."
+date: "2026-12-11"
+tags: [AI, Feature, Bug Fix]
+version: "2026.12.11"
+---
+
+## AI
+
+- **CoAudit follows the language you type.** Your engagement's, client's or firm's Agent language is now a default rather than a fixed rule. If you clearly write to CoAudit in a different language, it replies in yours and offers once to save it as your personal language. Nothing is saved unless you say yes.
+- **Your own choices still come first.** A language you pick for a chat or in your personal preferences always wins. Short or ambiguous messages keep the default language.
+- **Text written by the app doesn't count.** Starter suggestions, skill launches and similar prefilled prompts are not treated as your own writing when CoAudit decides which language to reply in.
+- **Mixed-language messages are handled with care.** Pasted account names, quoted text, and a request that includes a passage in another language don't cause CoAudit to switch languages by mistake.
+
+## Excel Imports
+
+- **A status report's Excel download now imports back.** The Requests sheet from a status report (with its #, Request, Status and Due columns) is now recognized instead of being rejected as an unrecognized layout. Request is used as the title, # as the number, and Due as the due date. Uncategorized Requests stay uncategorized instead of being imported under a "No category" category.
+- **Requests imported from an unrecognized spreadsheet now start as Outstanding.** When you hand such a spreadsheet to CoAudit, the imported Requests start as Outstanding rather than Hidden.
+
