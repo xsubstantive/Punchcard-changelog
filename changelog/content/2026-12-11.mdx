@@ -1,0 +1,39 @@
+---
+title: "Financial Statement Review severity ratings, step-by-step progress, and Excel Cite fixes"
+description: "Punchcard now rates every Financial Statement Review finding from 1 to 10, shows which step a review is on, and writes currency-coded amounts into Excel as numbers."
+date: "2026-12-11"
+tags: [Feature, AI, Bug Fix, Performance]
+version: "2026-12-11"
+---
+
+## Financial Statement Review
+
+- **Severity from 1 to 10 on every finding.** Each flagged check now carries a severity rating (9–10 critical, 7–8 high, 4–6 medium, 1–3 low). You can order the checks within each group by severity, so the most serious exceptions come first.
+- **Folded rows show their highest severity.** When a figure has several checks folded under one row, the row now shows the most severe one. A serious exception can no longer sit hidden on a page.
+- **Issues are rated by their most severe check.** An issue that combines a minor check with a serious one now shows and sorts as serious.
+- **Ratings for missing or mismatched items.** Missing reports or notes, leftover placeholders and contents entries that don't match their page are now rated on the same scale. Before, they were all rated high.
+- **Findings use priority numbers.** Financial statement findings are rated with the same priority numbers as Tasks. Priorities are editable, and checks default to priority order.
+- **See which step your review is on.** The chat now shows the review's current step and how far along it is, such as "Review step 1 of 5 · Reviewing pages 120/183". Steps include comparing with last year's statements, taking a second look, grouping issues and writing the summary.
+- **Faster follow-up runs.** When a review is carried on, sections already compared with last year's statements are not compared again. This avoids duplicate findings and a lot of repeated work on large statements.
+- **Judged checks stay judged.** A check the review has already judged keeps that judgement when it is recorded again. Checks you put back are no longer set aside by a later pass.
+- **More reliable cross-page tables.** Tables that continue across pages now line up more accurately, including pages set slightly wider or off by a line. Cross-page totals are also more reliable.
+
+## Excel add-in
+
+- **Cite writes currency-coded amounts as numbers.** Citing an amount like "1.234,56 EUR" or "GBP 1,234.56" into an empty cell now enters a number, not text, so formulas over the cell no longer show #VALUE!. Codes are recognised in any case. Amounts whose meaning depends on the file's regional settings, such as "1.500 SEK", stay as text so a wrong number is never entered.
+- **The Agent can format cells like the Home tab.** It can now set strikethrough, underline, font and size, vertical and horizontal alignment, indent, text orientation and shrink to fit.
+- **The Agent can show you things.** It can open a document at a given page, zoom or rotate the view, switch tabs and take you to specific cells.
+- **Pending updates refresh when you switch tabs.** Excel and Word pending updates now refresh before you change workspace tabs, and the tab you picked stays selected.
+
+## CoAudit
+
+- **Choose the language CoAudit replies in.** You can set a response language for a chat, for yourself under Settings > Preferences, or as a preferred language for an engagement, client or firm. CoAudit follows the nearest setting, keeps citations verbatim, and offers a switch before saving it. Web, Word and Excel behave the same way.
+
+## Reliability and fixes
+
+- **Large matching runs no longer run out of memory.** Match runs on very large Excel sources no longer hold excess citation data, which had caused runs to fail repeatedly.
+- **Client Home archive note names your firm.** The note about archived downloads now uses the firm's name instead of "Your audit team".
+- **JE sampling guide wording.** The guide now calls the assistant "Agent" consistently.
+- **JPEG images in CoAudit emails are better optimised.** Re-encoded JPEGs now use the intended compression setting.
+- **Release candidates with unreadable files are refused cleanly.** A reviewed file that can't be read is now rejected as invalid.
+
