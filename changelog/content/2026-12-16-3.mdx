@@ -1,0 +1,14 @@
+---
+title: "More reliable citation deletion and AI workpaper edits"
+description: "Punchcard fixes deleted citations that stayed on screen and AI edits that failed to save, making audit AI workpaper automation more dependable."
+date: "2026-12-16"
+tags: [Bug Fix, AI]
+version: "2026.12.16"
+---
+
+## Fixes
+
+- **Deleted citations now disappear right away.** Previously, deleting a citation whose quoted text ran across several lines could leave the row on screen and leave citation actions unavailable. The list now refreshes correctly and stays usable after a deletion.
+- **CoAudit workpaper edits no longer fail on a stray detail.** Some CoAudit edits to Workpaper cells were rejected and could end without the change being saved. These edits now go through the first time.
+- **Smoother animations on older browsers.** Some older browser versions could fail to load part of the screen because they couldn't play certain animations. Those screens now fall back to a simpler animation and load normally.
+
