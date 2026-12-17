@@ -1,0 +1,47 @@
+---
+title: "My Tasks Grouped by Client, Clearer Role Messages, and Financial Statement Review Trial Balance Check"
+description: "Punchcard now shows My Tasks as one request list you can group by client or engagement, explains why actions are unavailable for your role, and adds a trial balance check to Financial Statement Review."
+date: "2026-12-17"
+tags: [Feature, UI, AI, Performance, Bug Fix]
+version: "2026.12.17"
+---
+
+## New features
+
+- **My Tasks is now one request list across all your engagements.** It uses the same rows, filters, and display settings as an engagement's request list, so status, people, priority, due date, and the row menu work the same way.
+- **Group My Tasks by client or engagement.** In Display, choose Client or Engagement as the Grouping or Sub-grouping. Client groups show the client's logo and name. Rows show their full ID when engagement isn't a grouping level, so you can tell whose they are.
+- **Edit several requests at once, even across engagements.** Status, priority, and due date apply to the whole selection. Assignee and Category ask you to pick one engagement.
+- **Trial balance check in Financial Statement Review.** When the files include a trial balance, the review adds a Trial balance test (TB-1, TB-2, …) beside the current-year and prior-year tests. It checks each trial balance account against the balance sheet, income statement, or statement of changes in equity, and marks the check on the printed figure. Totals the statements add up themselves aren't checked, and statement amounts with no trial balance account aren't flagged.
+- **Team members who are no longer on the team are listed in Members.** You can add them back from there.
+- **Auditors who change an engagement join its team.** Making a change or leaving a comment adds you to the engagement's team. Viewing alone doesn't.
+
+## Improvements
+
+- **Add-in for roles without paid features.** The review pane shows the Viewer only, as in external review. Saved reasoning stays visible, but citations can't be added, changed, or cited by passage.
+- **Clear reasons when your role can't do something.** Greyed-out commands now stay visible and say why, and who can do it. This covers:
+  - Delete and Duplicate on requests
+  - Creating clients and changing who's on an engagement
+  - Client details and engagement properties
+  - The Firm menu, firm library items, and firm skills
+  - Categories and reference documents
+  - New and Restore in the Binder
+  - The Agent control in the header
+  - Adding files to a request
+- **Keyboard users can reach disabled commands and read their explanations.**
+- **Clearer delete confirmations for requests, clients, and engagements.** They list what will be deleted, and ask you to type the name when client users or teammates are on it. Staff who can't delete are told a firm admin can.
+- **A firm setting controls who can delete clients and engagements.**
+- **A creator can delete a client or engagement only while it is empty.** Firm admins, and managers where the firm allows it, can delete more. Work that has been signed or retained stays with a firm admin.
+- **My Tasks loads faster.** It draws from one read of your work instead of reading each engagement's full list.
+- **Better handling of My Tasks errors.** If an engagement can't be loaded, My Tasks says so and offers Try again. Assigned items with no engagement are counted rather than dropped.
+- **My Tasks category groups follow each engagement's own order** when grouped under an engagement.
+
+## Fixes
+
+- **Fixed ⌘K category changes** applying categories from the wrong engagement in lists with several engagements' rows.
+- **Fixed Copy link and Open in New tab or New window** for My Tasks rows, which now use the row's own address.
+- **Removed the Show empty groups switch from My Tasks,** where it did nothing.
+- **Screen readers now announce a row's full ID.**
+- **Private notes and staff-only comments stay private** in search, reports, exports, and evidence.
+- **Fixed the Home header** so the firm name is a direct Home link for non-admin staff.
+- **Fixed Home** so cached client engagements are kept when a refresh fails.
+
