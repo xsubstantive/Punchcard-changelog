@@ -1,0 +1,21 @@
+---
+title: "Faster, More Accurate OCR Status Badges Across Your Files"
+description: "Punchcard makes file text-status badges update faster and more accurately, so auditors see the correct OCR state for large-file processing without reloading."
+date: "2026-12-18"
+tags: [Performance, Bug Fix, UI]
+version: "2026.12.18"
+---
+
+## Improvements
+
+- **Smoother file lists**: The text-status badges on your files now update only when something actually changes for that file, so file lists with many documents feel more responsive.
+- **Faster status checks on large engagements**: Checking the text status of many files at once is noticeably quicker.
+- **Less background activity**: Status checks pause while your browser tab is hidden and pick up again when you return.
+
+## Fixes
+
+- **Excel add-in Run OCR**: When you run OCR on a file from the Excel add-in, the file's badge now shows **OCR running** right away instead of the previous "Needs OCR" status.
+- **Returning to a long-hidden tab**: After leaving a tab in the background for a while, file badges now show the current state instead of a stale one, and the viewer is told when OCR finishes.
+- **Page counts**: Files that belong to a grouped data source now show a consistent page count in status checks.
+- **Run OCR completion**: When a Run OCR finishes, the badge updates to **Mixed** without needing a page reload.
+
