@@ -1,0 +1,45 @@
+---
+title: "On-demand OCR for scanned pages, plus Excel and Financial Statement Review reliability fixes"
+description: "Punchcard now reads PDFs quickly and runs OCR only on scanned pages when needed, with clear file badges, a Run OCR action, and more reliable Excel and Financial Statement Review work for auditors."
+date: "2026-12-18"
+tags: [Feature, AI, Automation, UI, Bug Fix]
+version: "2026.12.18"
+---
+
+## Scanned pages and on-demand OCR
+
+- **PDFs are no longer OCR'd in full on every upload.** Punchcard reads the text already in the PDF and flags only the pages that look scanned. Images still get OCR when you upload them.
+- **Each file now shows where its text came from.** The badge reads Text, Needs OCR, OCR running, OCR, Mixed, or a file-type label for spreadsheets, CSVs, emails and similar files. It appears in the Files tab, Request files, the document details panel, the viewer, and the Excel and Word add-in file lists.
+- **Run OCR on the pages that need it.** Use the file menu, the document details panel, or the badge itself. You can also select several files and run OCR on them in one step.
+  - With the right permission, you can run OCR on the remaining pages, or on every page if a file's text reads wrong.
+  - Pages that were already OCR'd keep their text.
+- **File search tells you what it missed.** If scanned pages in your search results haven't been OCR'd, a line under the results says how many files are affected. Choose **Run OCR** to run it from there.
+- **Automations, classification and CoAudit run OCR on scanned pages when they need to.** They run it before they read the text, and only on the pages they use. CoAudit can also run OCR when you ask and report how it went. The old "reprocess with Azure" option in CoAudit is gone.
+- **Clearer failure states.**
+  - Badges read **Reading text…**, **Couldn't read** and **OCR failed**.
+  - Each failure gets a one-sentence reason, such as a password-protected PDF versus a damaged one.
+  - Where a retry is possible, the badge offers a next step.
+- **Unlock password-protected PDFs.** Choose **Unlock with password…** on a PDF's "Couldn't read" badge. The password is used in your browser and isn't sent anywhere. An unlocked copy is saved beside the original and read like a new upload.
+- **Deleted files are never offered for OCR.** Deleted or deactivated files are left out of OCR counts and Run OCR actions.
+- A new guide page, **Scanned pages and OCR**, explains each badge and action.
+
+## Excel
+
+- **Delete a cell's reasoning and citations together** from the Viewer. It's one action, and Excel's Undo reverses it.
+- **Excel's own Undo is now the way to undo your changes.** The Undo and Reapply buttons in the chat transcript, and the Undo on the trial balance message, have been removed. CoAudit can still undo its own writes.
+- **Large writes finish more reliably.**
+  - A write that was cancelled but never finished no longer holds up everything after it.
+  - Writes that are still landing, including when several workbooks are open at once, are given more time to complete.
+  - Long runs of approved writes no longer time out together while earlier ones are still being applied.
+
+## Financial Statement Review
+
+- **Revising a carried-over check now updates it in place.** Before, it added a second check next to the original, and that could block grouping.
+- **Opening a statement from a chat that has no review task** no longer stops CoAudit from recording findings.
+- **Prior-year comparison no longer fails on a malformed wording change.** Sections that still need comparing are named so the review can continue.
+
+## Other fixes
+
+- Clearer help text for how archived clients affect notifications.
+- CoAudit keeps fresh reports and explains former contributors' access more clearly.
+
