@@ -1,0 +1,24 @@
+---
+title: "Reliable PDF Uploads and Readable Dark Mode in the Office Add-in"
+description: "Punchcard fixes PDF uploads that failed on certain files and makes text legible throughout the dark Office add-in pane, so audit workpaper automation stays smooth."
+date: "2026-12-18"
+tags: [Bug Fix, UI]
+version: "2026.12.18"
+---
+
+## Fixes
+
+- **PDFs that previously failed to upload now process.** Some PDFs contain hidden unreadable characters in their text. These made the upload fail. Punchcard now removes them and keeps the rest of the file's text, so large-file processing completes.
+
+## Improvements
+
+- **Dark mode in the Office add-in is easier to read.** Text that was hard to see on dark backgrounds is now legible across the pane:
+  - **The Add files button** on the CoAudit welcome screen has its blue fill back.
+  - **Word, spreadsheet, CSV and text viewers** show documents on a light page, so text the document doesn't color itself stays readable.
+  - **The viewer's file picker, chat cards and Financial Statement Review cards** show their text clearly. This includes proposed returns and the statement review card.
+  - **Binder preparation, category renaming and the Request intake form builder** are readable in dark mode.
+  - **Status colors** (red, amber and blue text and icons) are legible. These appear in file icons, the OCR badge, the filter menu and file drop areas.
+- **Increase Contrast is respected.** Document pages in the dark pane now keep the sharper edges you get when your system's Increase Contrast setting is on.
+
+Light mode looks the same as before.
+
