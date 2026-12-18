@@ -1,0 +1,24 @@
+---
+title: "Password-protected PDF badge, clearer Run OCR in the Excel add-in, and more reliable file numbers"
+description: "Punchcard now clearly flags password-protected PDFs, shows text-source badges on sub-request files, and fixes several text-reading and footing issues so audit AI results stay accurate."
+date: "2026-12-18"
+tags: [Feature, Bug Fix, UI]
+version: "2026.12.18"
+---
+
+## New
+
+- **Password-protected PDFs have their own badge.** A PDF that can't be read because it needs a password now shows an amber "Password-protected" label with a lock, instead of a red "Couldn't read" with a Retry option that could never work. In the web app, you can unlock the file with a password. In the Excel add-in, upload a copy without a password.
+
+## Improvements
+
+- **Sub-request files show their text-source badge.** Files in an opened sub-request row now display the same text-reading badge (OCR, Text, Needs OCR, Mixed) you already see in the Request's folders.
+- **Clearer wording in the Excel add-in.** "Recognize text" is now **Run OCR** (or "Run OCR on N files" for several files), with a matching icon and an "OCR running…" status while it works.
+- **Clicking a text badge in the Context tab** now opens its details. Click the rest of the row to open the file.
+
+## Fixes
+
+- **A newly added PDF's first read is no longer shown as OCR running** in the Excel add-in, and it no longer holds up Run OCR or Use PDF text when you select several files.
+- **Ticks, footings and math-lasso numbers stay on the right figure.** When a page is re-read, new tick marks and footings no longer pick up values or tick marks from a different figure that used to sit in the same position.
+- **Page text and citations update everywhere after a page is upgraded.** Previously, some sessions could keep showing a page's old text and citations until the service was restarted.
+
