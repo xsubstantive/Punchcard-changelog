@@ -1,0 +1,31 @@
+---
+title: "Word-linked statements, recognized-words view and one-page OCR, and a new Financial Statement Review for everyone"
+description: "Punchcard now links Word values and tables to accepted Workpaper cells, shows how every PDF page was read with one-click OCR, and gives all firms the new Financial Statement Review."
+date: "2026-12-19"
+tags: [Feature, AI, UI, Bug Fix]
+version: "2026.12.19"
+---
+
+## Features
+
+- **Live links from Word to your binder.** Link values and tables in a Word document to cells and ranges in an accepted binder workbook. Linked amounts appear as Excel shows them, and linked tables get a statement-style look. Updates apply to all links to a workbook together, so a statement never mixes versions. This is rolling out gradually.
+- **Statement checks in Word.** After link updates, or on demand in Settings, Punchcard checks that totals foot to their parts, flags rounding differences, finds one amount shown two ways, flags edits made in Word, and lists records in a linked table that no link shows.
+- **Binder items in the Word and Excel add-in.** Binder items now appear in Context and Browse, read-only, with their current accepted file.
+- **Show recognized words.** In the Excel add-in viewer, turn on boxes around every word Punchcard has read on a PDF or image page. Each page is labeled with how it was read (Text, OCR, or OCR suggested), and hovering a word shows its text. Web file previews also offer Word outlines.
+- **Run OCR on a single page.** From a page's badge, run OCR on just that page, and see when it is running, has failed, or needs another try. Tables on that page refresh to match.
+- **Clearer OCR badge.** The OCR badge is now yellow and shows how many pages are suggested for OCR (for example "3 of 12 pages"). It lists page ranges, the reason for each, and links to open the file at that page. A Mixed badge lists which pages were read as Text and which as OCR.
+- **Drop files anywhere on the chat.** Drag files onto any part of the chat to attach them, not only the message box.
+
+## Improvements
+
+- **Financial Statement Review:** everyone now gets the new Financial Statement Review. Reviews created with the earlier version are converted and offer **Run FSR**.
+- **Hidden requests keep their sub-requests hidden.** Sub-requests under a Hidden Request start Hidden and move in and out of Hidden with it. Clients can't open, list, upload to, or comment on them, and the status picker explains why a status can't be chosen.
+- **Set up sampling…** now lives in the workpaper panel's ⋯ menu, next to Sample.
+- **Analytics:** the Workflows product replaces Workpapers and counts only firm users who started a workflow run.
+- **Connector reliability:** chat turns that continue after you leave are no longer cut short when the service updates.
+
+## Fixes
+
+- Notification cards keep their size when you hover over them in a narrow task pane.
+- PDF pages with readable text are preserved, and Word statement checks now report when they could not complete.
+
