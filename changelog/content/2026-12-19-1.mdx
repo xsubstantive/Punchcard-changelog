@@ -1,0 +1,15 @@
+---
+title: "More reliable PDF page reading across exports, sampling, and search"
+description: "Punchcard now stops pages that still need text recognition from being silently left out of exports, samples, and search results, so audit AI results are more complete."
+date: "2026-12-19"
+tags: [Bug Fix, AI]
+version: "2026.12.19"
+---
+
+## Fixes
+
+- **Pages still being read are no longer quietly skipped.** When a PDF page still needs text recognition, Punchcard no longer leaves it out of exports, sampling reports, or search results without telling you.
+- **Pages that change after they are read are handled more safely.** If a page's content changes in place, Punchcard no longer relies on an out-of-date reading of it.
+- **Clearer citations.** Citations that point to a page that hasn't been fully read are now distinguished from those that point to pages that have.
+- **More dependable automation.** Workpaper automation now waits for the required pages to be fully read before moving ahead, so results aren't built on incomplete information.
+
