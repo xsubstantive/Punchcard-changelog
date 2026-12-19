@@ -1,0 +1,17 @@
+---
+title: "CoAudit Reads Scanned PDF Evidence and Flags Incomplete Searches"
+description: "Punchcard's CoAudit can now read scanned PDF evidence when you ask it to, and it tells you when a PDF search didn't cover every page."
+date: "2026-12-19"
+tags: [AI, Feature, Bug Fix]
+version: "2026.12.19"
+---
+
+## Improvements
+
+- **CoAudit can read scanned PDF evidence on request.** When a PDF is a scan with no readable text, CoAudit can now run text recognition (OCR) on it during your conversation. This helps when your supporting documents are scans or photos.
+
+## Fixes
+
+- **Incomplete PDF searches are now flagged.** If a PDF search didn't cover every page, for example because some pages still need text recognition, Punchcard now tells you. Pages are no longer skipped without notice, so you can tell when a "no results" answer may be incomplete.
+- **Finished text recognition jobs are now reported correctly.** Punchcard now reports completed text recognition runs accurately, so you can see when a document has been processed.
+
