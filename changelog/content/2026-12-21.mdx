@@ -1,0 +1,29 @@
+---
+title: "Lead Sheet Review and Walkthrough Report Templates, Draft Review in Binders, and Clearer Workpaper Panels"
+description: "Punchcard adds lead sheet review and live walkthrough report templates for CoAudit triggers, a clearer way to review proposed Workpaper drafts, and improved scanned-page viewing for audit AI workflows."
+date: "2026-12-21"
+tags: [Feature, AI, Automation, UI, Bug Fix]
+version: "2026-12-21"
+---
+
+## New Features
+
+- **Lead sheet review template:** Choosing "Review evidence against the lead sheet" from the **+** menu in the Triggers tab now opens a short setup first. Pick a binder item that's already there, upload a workbook, or add an empty placeholder to upload into later. The trigger then reviews each control a Request names against the lead sheet and writes Pass, Incomplete or Fail with reasoning and citations. Each run produces one proposed version of the lead sheet, plus a team note for each Request. If a workbook doesn't upload, the setup stays open so you can retry without creating a duplicate item.
+- **Live walkthrough report template:** When a recording is uploaded to a Request with "Live" in its title, CoAudit writes a Word walkthrough report from the recording, with screenshots cited to the moments they come from. The report is saved in the engagement's files.
+- **Proposed versions on any Request trigger:** A trigger on a Request can now be set to propose a version of any binder item, not just its own.
+
+## Improvements
+
+- **Proposed drafts sit under the file:** Each open draft of a binder item now appears as its own row beneath the File row, with **Reject**, **Compare** and **Approve** actions. Drafts that can't be approved yet say why. Narrow panels move the actions beneath the name so long file names stay readable.
+- **Undo after rejecting a draft:** Rejecting a draft now shows an Undo option for a few seconds, and Version history's Reject works the same way.
+- **Keyboard focus follows your decision:** After you approve, reject or undo a draft, focus lands on a sensible next item instead of getting lost.
+- **Scanned pages open where the words are recognized:** Page links on badges now open the viewer showing the recognized words, and the word tooltip shows only the word itself.
+- **Cleaner template menu:** The **+** menu now offers the two templates above. Earlier templates are no longer listed there, but General triggers and Copy files can still be made from **Start from scratch**.
+
+## Fixes
+
+- **No empty "Accounts covered" section:** Workpapers that cover no trial balance accounts no longer show an empty section. They now say no accounts are linked yet and point to where you can set them up.
+- **More reliable lead sheet retries:** Retrying a lead sheet review stays on the saved workbook instead of starting over.
+- **Walkthrough screenshots:** Walkthrough triggers can now use screenshots from recordings and private notes.
+- **Excel file prompts:** Removed four extra file prompts that appeared below pinned skills in Excel.
+
